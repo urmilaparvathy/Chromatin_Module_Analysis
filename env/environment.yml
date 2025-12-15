@@ -1,0 +1,19 @@
+name: chromatin-modules
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - r-base=4.3
+  - r-tidyverse
+  - r-wgcna
+  - r-data.table
+  - bioconductor-genomicranges
+  - bioconductor-rtracklayer
+  - deeptools
+  - bedtools
+  - samtools
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn

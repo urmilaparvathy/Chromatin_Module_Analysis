@@ -1,0 +1,8 @@
+data/raw/*
+!data/raw/.gitkeep
+*.log
+*.tmp
+__pycache__/
+.Rhistory
+.RData
+.env
