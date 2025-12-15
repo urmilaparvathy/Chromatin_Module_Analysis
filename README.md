@@ -40,7 +40,16 @@ All datasets are publicly available and processed using standardized ENCODE pipe
 - Results are consistent with known active and repressive chromatin states
 
 ---
+## Key Figures
 
+### Module-wise promoter chromatin states
+**H3K4me3 (active promoter mark)**  
+![H3K4me3 by module](results/figures/H3K4me3_by_module.png)
+
+**H3K27me3 (repressive Polycomb mark)**  
+![H3K27me3 by module](results/figures/H3K27me3_by_module.png)
+
+---
 ## Tools & Technologies
 - Linux (WSL / Ubuntu)
 - Python (pandas)
@@ -51,6 +60,14 @@ All datasets are publicly available and processed using standardized ENCODE pipe
 
 ---
 
+## Methods Snapshot
+- RNA-seq gene-level expression processed and log-normalized in R
+- Expression modules detected using unsupervised clustering
+- Promoters defined as TSS ± 2 kb (GENCODE v19, hg19)
+- ChIP-seq signals (H3K4me3, H3K27me3) summarized per promoter using DeepTools
+- Chromatin signals integrated with expression modules and visualized using ggplot2
+
+---
 ## Project Structure
 
 Chromatin_Module_Analysis/
